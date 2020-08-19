@@ -136,6 +136,9 @@ Samelson, R. M., L. W. O’Neill, D. B. Chelton, E. D. Skyllingstad, P. L. Barbo
 
 Alves JMR, Caldeira R, Miranda (2020) Dynamics and oceanic response of the Madeira tip-jets Quarterly Journal of the Royal Meteorological Society DOI: 10.1002/qj.3825
 
+Liu, X., Duan,Y., and Huo, Z. (2020). Development of a coupled atmosphere–ocean typhoon regional assimilation and prediction system for operational typhoon forecasting by the Chinese Academy of Meteorological Sciences—part I: experiments of Western North Pacific typhoons in 2016. Ocean Dynamics (2020) 70:1225–1238. https://doi.org/10.1007/s10236-020-01394-0
+
+Chen, L., Gong, W., Zhang, H., Zhu, L., & Cheng, W. (2020). Lateral circulation and associated sediment transport in a convergent estuary. Journal of Geophysical Research: Oceans, 125, e2019JC015926. https://doi.org/10.1029/2019JC015926
 
 Forecast systems:
 Hydro and Agro Informatics Institute
