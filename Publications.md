@@ -140,6 +140,8 @@ Liu, X., Duan,Y., and Huo, Z. (2020). Development of a coupled atmosphere–ocea
 
 Chen, L., Gong, W., Zhang, H., Zhu, L., & Cheng, W. (2020). Lateral circulation and associated sediment transport in a convergent estuary. Journal of Geophysical Research: Oceans, 125, e2019JC015926. https://doi.org/10.1029/2019JC015926
 
+Alimohammadi, M., Malakooti, H.,and Rahbani, M. (2020). Comparison of momentum roughness lengths of the WRF-SWAN online coupling and WRF model in simulation of tropical cyclone Gonu. Ocean Dynamics. https://doi.org/10.1007/s10236-020-01417-w
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
