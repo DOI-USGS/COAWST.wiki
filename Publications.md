@@ -150,7 +150,7 @@ USGS Woods Hole
 http://woodshole.er.usgs.gov/project-pages/cccp/public/COAWST.htm
 
 North Carolina State University
-http://omgsrv1.meas.ncsu.edu:8080/ocean-circulation-useast2/
+http://omgsrv1.meas.ncsu.edu:8080/CNAPS/atm.jsp
 
 Madeira Island Oceanic Observatory forecasting
 https://oom.arditi.pt/mission072018/
