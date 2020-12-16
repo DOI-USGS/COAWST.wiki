@@ -142,6 +142,8 @@ Chen, L., Gong, W., Zhang, H., Zhu, L., & Cheng, W. (2020). Lateral circulation 
 
 Alimohammadi, M., Malakooti, H. & Rahbani, M. Comparison of momentum roughness lengths of the WRF-SWAN online coupling and WRF model in simulation of tropical cyclone Gonu. Ocean Dynamics 70, 1531–1545 (2020). https://doi.org/10.1007/s10236-020-01417-w
 
+Porchetta, S, Temel, O, Warner, JC, et al. Evaluation of a roughness length parametrization accounting for wind–wave alignment in a coupled atmosphere–wave model. Q J R Meteorol Soc. 2020; 1– 22. https://doi.org/10.1002/qj.3948
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
