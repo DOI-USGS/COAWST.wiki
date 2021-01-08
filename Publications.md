@@ -144,6 +144,8 @@ Alimohammadi, M., Malakooti, H. & Rahbani, M. Comparison of momentum roughness l
 
 Porchetta, S., Temel,O.,Warner,. J.C.,  Muñoz‐Esparza, D., Monbaliu, J., van Beeck, J., van Lipzig, N. (2020). Evaluation of a roughness length parametrization accounting for wind–wave alignment in a coupled atmosphere–wave model. Q J R Meteorol Soc. 2020; 1– 22. https://doi.org/10.1002/qj.3948
 
+Guoqiang,L., Kumar, N., Harcourt, R., and Perrie, W. (2020). Bulk, Spectral and Deep-Water Approximations for Stokes Drift: Implications for Coupled Ocean Circulation and Surface Wave Models, Journal Earth and Space Science, https://doi.org/10.1002/essoar.10503334.1
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
