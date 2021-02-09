@@ -146,6 +146,8 @@ Porchetta, S., Temel,O.,Warner,. J.C.,  Muñoz‐Esparza, D., Monbaliu, J., van 
 
 Guoqiang,L., Kumar, N., Harcourt, R., and Perrie, W. (2020). Bulk, Spectral and Deep-Water Approximations for Stokes Drift: Implications for Coupled Ocean Circulation and Surface Wave Models, Journal Earth and Space Science, https://doi.org/10.1002/essoar.10503334.1
 
+Azevedo, C. C., Camargo, C. M. L., Alves, J., & Caldeira, R. M. A. (2020). Convection and heat transfer in island (warm) wakes, Journal of Physical Oceanography, . Retrieved Feb 9, 2021, from https://journals.ametsoc.org/view/journals/phoc/aop/JPO-D-20-0103.1/JPO-D-20-0103.1.xml
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
