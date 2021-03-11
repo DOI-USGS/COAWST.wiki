@@ -148,6 +148,9 @@ Guoqiang,L., Kumar, N., Harcourt, R., and Perrie, W. (2020). Bulk, Spectral and 
 
 Azevedo, C. C., Camargo, C. M. L., Alves, J., & Caldeira, R. M. A. (2020). Convection and heat transfer in island (warm) wakes, Journal of Physical Oceanography, . Retrieved Feb 9, 2021, from https://journals.ametsoc.org/view/journals/phoc/aop/JPO-D-20-0103.1/JPO-D-20-0103.1.xml
 
+Dukhovskoy Dmitry S., Morey Steven L., Chassignet Eric P., Chen Xu, Coles Victoria J., Cui Linlin, Harris Courtney K., Hetland Robert, Hsu Tian-Jian, Manning Andrew J., Stukel Michael, Thyng Kristen, Wang Jiaze (2021). Development of the CSOMIO Coupled Ocean-Oil-Sediment-Biology Model. Frontiers in Marine Science, 8, https://www.frontiersin.org/article/10.3389/fmars.2021.629299.
+  
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
