@@ -152,6 +152,8 @@ Dukhovskoy Dmitry S., Morey Steven L., Chassignet Eric P., Chen Xu, Coles Victor
   
 Grimes, D., & Feddersen, F. (2021). The self-similar stratified inner-shelf response to transient rip-current-induced mixing. Journal of Fluid Mechanics, 915, A82. doi:10.1017/jfm.2021.140
 
+Biddle, M.M., Palinkas, C.M. & Sanford, L.P. Modeling Impacts of Submersed Aquatic Vegetation on Sediment Dynamics Under Storm Conditions in Upper Chesapeake Bay. Estuaries and Coasts (2021). https://doi.org/10.1007/s12237-021-00941-2
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
