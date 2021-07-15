@@ -1,3 +1,9 @@
+2021 Training
+In 2021 the training was virtual, and over 125 people were invited. 
+Presentations and video recordings are available here:
+https://drive.google.com/drive/u/0/folders/1OIV4r5lym-kRiBvuOMpojjySXgxWDsZy
+
+********************************************************************************
 2019 Training
 In 2019 we held a training on the North Carolina State University Campus:
 http://oomg.meas.ncsu.edu/index.php/coawst-training-at-ncsu/
