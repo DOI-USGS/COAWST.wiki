@@ -154,6 +154,8 @@ Grimes, D., & Feddersen, F. (2021). The self-similar stratified inner-shelf resp
 
 Biddle, M.M., Palinkas, C.M. & Sanford, L.P. Modeling Impacts of Submersed Aquatic Vegetation on Sediment Dynamics Under Storm Conditions in Upper Chesapeake Bay. Estuaries and Coasts (2021). https://doi.org/10.1007/s12237-021-00941-2
 
+Pranić, P., Denamiel, C., and Vilibić, I.: Performance of the Adriatic Sea and Coast (AdriSC) climate component – a COAWST V3.3-based one-way coupled atmosphere–ocean modelling suite: ocean results, Geosci. Model Dev., 14, 5927–5955, https://doi.org/10.5194/gmd-14-5927-2021, 2021.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
