@@ -158,6 +158,10 @@ Pranić, P., Denamiel, C., and Vilibić, I.: Performance of the Adriatic Sea and
 
 Ardağ, D., & Wilson, G. (2021). Sensitivity of Surface Currents to Bathymetry in a Partially-Mixed Estuary with Applications to Inverse Modeling, Journal of Atmospheric and Oceanic Technology (published online ahead of print 2021). Retrieved Dec 29, 2021, from https://journals.ametsoc.org/view/journals/atot/aop/JTECH-D-21-0089.1/JTECH-D-21-0089.1.xml
 
+Catherine Drinkorn, Jan Saynisch-Wagner, Gabriele Uenzelmann-Neben, Maik Thomas,
+Decadal climate sensitivity of contouritic sedimentation in a dynamically coupled ice-ocean-sediment model of the North Atlantic,
+Palaeogeography, Palaeoclimatology, Palaeoecology, Volume 572, 2021, 110391, ISSN 0031-0182, https://doi.org/10.1016/j.palaeo.2021.110391.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
