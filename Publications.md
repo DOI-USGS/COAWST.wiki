@@ -162,6 +162,8 @@ Catherine Drinkorn, Jan Saynisch-Wagner, Gabriele Uenzelmann-Neben, Maik Thomas,
 Decadal climate sensitivity of contouritic sedimentation in a dynamically coupled ice-ocean-sediment model of the North Atlantic,
 Palaeogeography, Palaeoclimatology, Palaeoecology, Volume 572, 2021, 110391, ISSN 0031-0182, https://doi.org/10.1016/j.palaeo.2021.110391.
 
+Xu, Y., Kalra, T. S., Ganju, N. K., & Fagherazzi, S. (2022). Modeling the dynamics of salt marsh development in coastal land reclamation. Geophysical Research Letters, 49, e2021GL095559. https://doi.org/10.1029/2021GL095559
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
