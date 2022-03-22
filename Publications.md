@@ -164,6 +164,8 @@ Palaeogeography, Palaeoclimatology, Palaeoecology, Volume 572, 2021, 110391, ISS
 
 Xu, Y., Kalra, T. S., Ganju, N. K., & Fagherazzi, S. (2022). Modeling the dynamics of salt marsh development in coastal land reclamation. Geophysical Research Letters, 49, e2021GL095559. https://doi.org/10.1029/2021GL095559
 
+Pezzi, L.P., Quadro, M.F.L., Lorenzzetti, J.A. et al. The effect of Oceanic South Atlantic Convergence Zone episodes on regional SST anomalies: the roles of heat fluxes and upper-ocean dynamics. Clim Dyn (2022). https://doi.org/10.1007/s00382-022-06195-3
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
