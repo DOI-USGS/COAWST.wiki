@@ -21,6 +21,7 @@ Grifoll, M., A. L. Aretxabaleta, J. L. Pelegr ı, M. Espino, J. C. Warner, and A
 Zambon, J.B., He, R., and Warner, J.C. (2014).  Investigation of Hurricane Ivan using the Coupled Ocean-Atmosphere-Wave-Sediment Transport (COAWST) Model, Ocean Dynamics, DOI 10.1007/s10236-014-0777-7.
 
 Grifoll, M., Gracia, V., Aretxabaleta, A., Guillen, J., Espino, M., Warner, J.C. (2014). Formation of fine sediment deposit from a flash-flood river in the Mediterranean Sea. Journal of Geophysical Research, Oceans, 119, 5837-5853, doi:10.1002/2014JC010187.
+
 Rong, Z., Hetland, R., Zhang, W., and Zhang, X. (2014). Current-wave interaction in the Mississippi-Atchafalaya river plume on the Texas-Louisiana shelf. Ocean Modelling, 84, 67-83.
 
 Zambon, J.B., He, R., and Warner, J.C. (2014). Tropical to Extratropical:  Marine Environmental Changes Associated with Superstorm Sandy Prior to its Landfall, Geophysical Research Letters, 41, doi:10.1002/2014GL061357.
