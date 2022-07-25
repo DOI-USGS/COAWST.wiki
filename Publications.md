@@ -163,9 +163,13 @@ Catherine Drinkorn, Jan Saynisch-Wagner, Gabriele Uenzelmann-Neben, Maik Thomas,
 Decadal climate sensitivity of contouritic sedimentation in a dynamically coupled ice-ocean-sediment model of the North Atlantic,
 Palaeogeography, Palaeoclimatology, Palaeoecology, Volume 572, 2021, 110391, ISSN 0031-0182, https://doi.org/10.1016/j.palaeo.2021.110391.
 
-Xu, Y., Kalra, T. S., Ganju, N. K., & Fagherazzi, S. (2022). Modeling the dynamics of salt marsh development in coastal land reclamation. Geophysical Research Letters, 49, e2021GL095559. https://doi.org/10.1029/2021GL095559
+Dongxiao Yin, Z. George Xue, Warner John, Daoyang Bao, Yongjie Huang; Wei Yu. (2021). Hydrometeorology and Hydrology of Flooding in Cape Fear River Basin During Hurricane Florence in 2018. Journal of Hydrology, https://doi.org/10.1016/j.jhydrol.2021.127139.
 
 Pezzi, L.P., Quadro, M.F.L., Lorenzzetti, J.A. et al. The effect of Oceanic South Atlantic Convergence Zone episodes on regional SST anomalies: the roles of heat fluxes and upper-ocean dynamics. Clim Dyn (2022). https://doi.org/10.1007/s00382-022-06195-3
+
+Xu, Y., Kalra, T. S., Ganju, N. K., & Fagherazzi, S. (2022). Modeling the dynamics of salt marsh development in coastal land reclamation. Geophysical Research Letters, 49, e2021GL095559. https://doi.org/10.1029/2021GL095559
+
+Hegermiller, C.A., Warner, J.C., Olabarrieta, M., Sherwood, C.R., and Kalra, T. (2022). Barrier island breach dynamics during Hurricanes Sandy and Matthew Journal of Geophysical Research - Earth Surface, https://doi.org/10.1029/2021JF006307.
 
 Forecast systems:
 Hydro and Agro Informatics Institute
