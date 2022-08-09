@@ -153,6 +153,8 @@ Dukhovskoy Dmitry S., Morey Steven L., Chassignet Eric P., Chen Xu, Coles Victor
   
 Grimes, D., & Feddersen, F. (2021). The self-similar stratified inner-shelf response to transient rip-current-induced mixing. Journal of Fluid Mechanics, 915, A82. doi:10.1017/jfm.2021.140
 
+Feddersen, F., Boehm, A. B., Giddings, S. N., Wu, X., & Liden, D. (2021). Modeling untreated wastewater evolution and swimmer illness for four wastewater infrastructure scenarios in the San Diego-Tijuana (US/MX) border region. GeoHealth, 5, e2021GH000490. https://doi.org/10.1029/2021GH000490
+
 Biddle, M.M., Palinkas, C.M. & Sanford, L.P. Modeling Impacts of Submersed Aquatic Vegetation on Sediment Dynamics Under Storm Conditions in Upper Chesapeake Bay. Estuaries and Coasts (2021). https://doi.org/10.1007/s12237-021-00941-2
 
 Pranić, P., Denamiel, C., and Vilibić, I.: Performance of the Adriatic Sea and Coast (AdriSC) climate component – a COAWST V3.3-based one-way coupled atmosphere–ocean modelling suite: ocean results, Geosci. Model Dev., 14, 5927–5955, https://doi.org/10.5194/gmd-14-5927-2021, 2021.
