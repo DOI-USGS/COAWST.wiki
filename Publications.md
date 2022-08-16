@@ -173,6 +173,8 @@ Xu, Y., Kalra, T. S., Ganju, N. K., & Fagherazzi, S. (2022). Modeling the dynami
 
 Hegermiller, C.A., Warner, J.C., Olabarrieta, M., Sherwood, C.R., and Kalra, T. (2022). Barrier island breach dynamics during Hurricanes Sandy and Matthew Journal of Geophysical Research - Earth Surface, https://doi.org/10.1029/2021JF006307.
 
+Kiran, P.V., Balaji, C. The future projection of cyclones in Bay of Bengal: a study using coupled ocean atmosphere model. Ocean Dynamics 72, 641–660 (2022). https://doi.org/10.1007/s10236-022-01522-y
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
