@@ -30,6 +30,8 @@ M.J. Lewis, S.P. Neill, M.R. Hashemi, M. Reza (2014). Realistic wave conditions 
 
 Spydell, M. S., F. Feddersen, M. Olabarrieta, J. Chen, R. T. Guza, B. Raubenheimer, and S. Elgar (2015), Observed and modeled drifters at a tidal inlet, J. Geophys. Res. Oceans, 120, 4825–4844, doi:10.1002/2014JC010541.
 
+Defne, Z. and Ganju, N.K., 2015. Quantifying the residence time and flushing characteristics of a shallow, back-barrier estuary: Application of hydrodynamic and particle tracking models. Estuaries and Coasts, 38(5), pp.1719-1734.
+
 M. Reza Hashemi, Simon P. Neill & Alan G. Davies (2015) A coupled tidewave model for the NW European shelf seas, Geophysical & Astrophysical Fluid Dynamics, 109:3, 234-253, DOI: 10.1080/03091929.2014.944909.
 
 Danqin Ren, Jiantin Du, Feng Hua, Yongzeng Yang, Lei Han (2016). Analysis of different atmospheric physical parameterizations in COAWST modeling system for the Tropical Storm Nock-ten application. Natural Hazards. 1-18, 10.1007/s11069-016-2225-0.    http://www.tandfonline.com/doi/abs/10.1080/03091929.2014.944909
@@ -73,6 +75,10 @@ Justin S. Rogers, Stephen G. Monismith, Oliver B. Fringer, David A. Koweek, Robe
 110, p 66-82, https://doi.org/10.1016/j.ocemod.2016.12.012.
 
 Kukulka, T., Jenkins, R. L., Kirby, J. T., Shi, F., & Scarborough, R. W. (2017). Surface wave dynamics in Delaware Bay and its adjacent coastal shelf. Journal of Geophysical Research: Oceans, 122, 8683–8706. https://doi.org/10.1002/2017JC013370.
+
+Kalra, T.S., Aretxabaleta, A., Seshadri, P., Ganju, N.K. and Beudin, A., 2017. Sensitivity analysis of a coupled hydrodynamic-vegetation model using the effectively subsampled quadratures method (ESQM v5. 2). Geoscientific Model Development, 10(12), pp.4511-4523.
+
+Ganju, N.K., Suttles, S.E., Beudin, A., Nowacki, D.J., Miselis, J.L. and Andrews, B.D., 2017. Quantification of storm-induced bathymetric change in a back-barrier estuary. Estuaries and Coasts, 40(1), pp.22-36.
 
 Safak, I., List, J. H., Warner, J. C., & Schwab, W. C. (2017). Persistent shoreline shape induced from offshore geologic framework: Effects of shoreface connected ridges. Journal of Geophysical Research: Oceans, 122, 8721–8738. https://doi.org/10.1002/2017JC012808.
 
@@ -120,6 +126,16 @@ Wang, A., Ralston, D., Bi, N., Cheng, Z., Wu, X., and Wang, H., 2019, Seasonal v
 Jia, Y., Whitney, M.M., 2019, Summertime Connecticut River Water Pathways and Wind Impacts, Journal of Geophysical Research: Oceans, 124, 1897-1914
 
 Prakash K. R., Vimlesh Pant, Tanuja Nigam, Effects of the sea surface roughness and sea-spray induced flux parameterization on the simulations of a tropical cyclone, Journal of Geophysical Research: Atmospheres, 124, DOI: 10.1029/2018JD029760, 2019.  
+
+Defne, Z., Ganju, N.K. and Moriarty, J.M., 2019. Hydrodynamic and morphologic response of a back-barrier estuary to an extratropical storm. Journal of geophysical research: Oceans, 124(11), pp.7700-7717.
+
+Donatelli, C., Ganju, N.K., Kalra, T.S., Fagherazzi, S. and Leonardi, N., 2019. Changes in hydrodynamics and wave energy as a result of seagrass decline along the shoreline of a microtidal back-barrier estuary. Advances in Water Resources, 128, pp.183-192.
+
+Kalra, T.S., Ganju, N.K. and Testa, J.M., 2020. Development of a submerged aquatic vegetation growth model in the Coupled Ocean–Atmosphere–Wave–Sediment Transport (COAWST v3. 4) model. Geoscientific Model Development, 13(11), pp.5211-5228.
+
+Scalpone, C.R., Jarvis, J.C., Vasslides, J.M., Testa, J.M. and Ganju, N.K., 2020. Simulated estuary-wide response of seagrass (Zostera marina) to future scenarios of temperature and sea level. Frontiers in Marine Science, 7, p.539946.
+
+Donatelli, C., Zhang, X., Ganju, N.K., Aretxabaleta, A.L., Fagherazzi, S. and Leonardi, N., 2020. A nonlinear relationship between marsh size and sediment trapping capacity compromises salt marshes’ stability. Geology, 48(10), pp.966-970.
 
 Chen, L., Gong, W., Scully, M. E., Zhang, H., Cheng, W., & Li, W. (2020). Axial wind effects on stratification and longitudinal sediment transport in a convergent estuary during wet season. Journal of Geophysical Research: Oceans, 125, e2019JC015254. https://doi.org/10.1029/2019JC015254
 
