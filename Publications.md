@@ -193,6 +193,8 @@ Hegermiller, C.A., Warner, J.C., Olabarrieta, M., Sherwood, C.R., and Kalra, T. 
 
 Kiran, P.V., Balaji, C. The future projection of cyclones in Bay of Bengal: a study using coupled ocean atmosphere model. Ocean Dynamics 72, 641–660 (2022). https://doi.org/10.1007/s10236-022-01522-y
 
+Xu, X., Voermans, J. J., Moon, I.-J., Liu, Q., Guan, C., & Babanin, A. V. (2022). Sea spray impacts on Tropical Cyclone Olwyn using a coupled atmosphere-ocean-wave model. Journal of Geophysical Research: Oceans, 127, e2022JC018557. https://doi.org/10.1029/2022JC018557
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
