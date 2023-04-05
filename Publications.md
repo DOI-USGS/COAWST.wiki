@@ -197,6 +197,8 @@ Xu, X., Voermans, J. J., Moon, I.-J., Liu, Q., Guan, C., & Babanin, A. V. (2022)
 
 Calvino, C., Dabrowski, T. & Dias, F. A study of the sea level and current effects on the sea state in Galway Bay, using the numerical model COAWST. Ocean Dynamics 72, 761–774 (2022). https://doi.org/10.1007/s10236-022-01532-w.
 
+Lin, S.; Sheng, J. Interactions between Surface Waves, Tides, and Storm-Induced Currents over Shelf Waters of the Northwest Atlantic. J. Mar. Sci. Eng. 2023, 11, 555. https://doi.org/10.3390/jmse11030555
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
