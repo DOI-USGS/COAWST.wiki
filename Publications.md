@@ -84,6 +84,8 @@ Safak, I., List, J. H., Warner, J. C., & Schwab, W. C. (2017). Persistent shorel
 
 Wandres, M., Wijeratne, E. M. S., Cosoli, S., & Pattiaratchi, C. (2017). The effect of the Leeuwin Current on offshore surface gravity waves in southwest western Australia. Journal of Geophysical Research: Oceans, 122, 9047–9067. https://doi.org/10.1002/2017JC013006.
 
+Du, J., Bolaños, R., and Guo Larsén, X.. (2017), The use of a wave boundary layer model in SWAN, J. Geophys. Res. Oceans, 122, 42– 62, doi:10.1002/2016JC012104](https://doi.org/10.1002/2016JC012104. 
+
 Osipov, S., & Stenchikov, G. (2017). Regional effects of the Mount Pinatubo eruption on the Middle East and the Red Sea. Journal of Geophysical Research: Oceans, 122, 8894–8912. https://doi.org/10.1002/2017JC013182
 
 Osipov, S., & Stenchikov, G. (2018). Simulating the regional impact of dust on the Middle East climate and the Red Sea. Journal of Geophysical Research: Oceans, 123, 1032–1047. https://doi.org/10.1002/2017JC013335
@@ -128,6 +130,8 @@ Jia, Y., Whitney, M.M., 2019, Summertime Connecticut River Water Pathways and Wi
 Prakash K. R., Vimlesh Pant, Tanuja Nigam, Effects of the sea surface roughness and sea-spray induced flux parameterization on the simulations of a tropical cyclone, Journal of Geophysical Research: Atmospheres, 124, DOI: 10.1029/2018JD029760, 2019.  
 
 Defne, Z., Ganju, N.K. and Moriarty, J.M., 2019. Hydrodynamic and morphologic response of a back-barrier estuary to an extratropical storm. Journal of geophysical research: Oceans, 124(11), pp.7700-7717.
+
+Larsén, XG, Du, J, Bolaños, R, et al. (2019). Estimation of offshore extreme wind from wind-wave coupled modeling. Wind Energy. 22: 1043– 1057. https://doi.org/10.1002/we.2339 
 
 Donatelli, C., Ganju, N.K., Kalra, T.S., Fagherazzi, S. and Leonardi, N., 2019. Changes in hydrodynamics and wave energy as a result of seagrass decline along the shoreline of a microtidal back-barrier estuary. Advances in Water Resources, 128, pp.183-192.
 
@@ -197,7 +201,10 @@ Xu, X., Voermans, J. J., Moon, I.-J., Liu, Q., Guan, C., & Babanin, A. V. (2022)
 
 Calvino, C., Dabrowski, T. & Dias, F. A study of the sea level and current effects on the sea state in Galway Bay, using the numerical model COAWST. Ocean Dynamics 72, 761–774 (2022). https://doi.org/10.1007/s10236-022-01532-w.
 
-Lin, S.; Sheng, J. Interactions between Surface Waves, Tides, and Storm-Induced Currents over Shelf Waters of the Northwest Atlantic. J. Mar. Sci. Eng. 2023, 11, 555. https://doi.org/10.3390/jmse11030555
+Fischereit J, Larsén XG and Hahmann AN (2022) Climatic Impacts of Wind-Wave-Wake Interactions in Offshore Wind Farms. Front. Energy Res. 10:881459. doi: 10.3389/fenrg.2022.881459](https://doi.org/10.3389/fenrg.2022.881459.
+
+Lin, S.; Sheng, J. (2023). Interactions between Surface Waves, Tides, and Storm-Induced Currents over Shelf Waters of the Northwest Atlantic. J. Mar. Sci. Eng. 2023, 11, 555. https://doi.org/10.3390/jmse11030555
+
 
 Forecast systems:
 Hydro and Agro Informatics Institute
