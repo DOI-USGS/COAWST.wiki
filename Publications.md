@@ -205,6 +205,7 @@ Fischereit J, Larsén XG and Hahmann AN (2022) Climatic Impacts of Wind-Wave-Wak
 
 Lin, S.; Sheng, J. (2023). Interactions between Surface Waves, Tides, and Storm-Induced Currents over Shelf Waters of the Northwest Atlantic. J. Mar. Sci. Eng. 2023, 11, 555. https://doi.org/10.3390/jmse11030555
 
+Chakraborty, T., Pattnaik, S. & Joseph, S. Influence of tropical cyclone Jawad on the surface and sub-surface circulation in the Bay of Bengal: ocean–atmosphere feedback. Ocean Dynamics 73, 619–637 (2023). https://doi.org/10.1007/s10236-023-01572-w
 
 Forecast systems:
 Hydro and Agro Informatics Institute
