@@ -207,6 +207,8 @@ Lin, S.; Sheng, J. (2023). Interactions between Surface Waves, Tides, and Storm-
 
 Chakraborty, T., Pattnaik, S. & Joseph, S. Influence of tropical cyclone Jawad on the surface and sub-surface circulation in the Bay of Bengal: ocean–atmosphere feedback. Ocean Dynamics 73, 619–637 (2023). https://doi.org/10.1007/s10236-023-01572-w
 
+Yoshikai, M., Nakamura, T., Herrera, E. C., Suwa, R., Rollon, R., Ray, R., Furukawa, K., Nadaoka, K. (2023)., Representing the impact of Rhizophora mangroves on flow in a hydrodynamic model (COAWST_rh v1.0): the importance of three-dimensional root system structures. Geosci. Model Dev., V 16, IS 20, 5847-5863, https://gmd.copernicus.org/articles/16/5847/2023/gmd-16-5847-2023.pdf, 10.5194/gmd-16-5847-2023.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
