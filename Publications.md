@@ -110,6 +110,8 @@ Gong, Wenping & Chen, Yunzhen & Zhang, Heng & Chen, Zhaoyun. (2018). Effects of 
 
 Prakash K.R.,Tanuja Nigam, Vimlesh Pant, Estimation of oceanic subsurface mixing under a severe cyclonic storm using a coupled atmosphere-ocean-wave model, Ocean Science, 14, 259-272, https://doi.org/10.5194/os-14-259-2018, 2018.  
 
+Pareja-Roman, L. F., Chant, R. J., & Ralston, D. K. (2019). Effects of locally generated wind waves on the momentum budget and subtidal exchange in a coastal plain estuary. Journal of Geophysical Research: Oceans, 124, 1005–1028. https://doi.org/10.1029/2018JC014585
+
 Lewis, M.J., Palmer, T., Hashemi, R. et al. (2019). Wave-tide interaction modulates nearshore wave height. Ocean Dynamics, 69: 367. https://doi.org/10.1007/s10236-018-01245-z
 
 P.A. Mooney, F.J. Mulligan, C.L. Bruyère, C.L. Parker, D.O. Gill (2019) Investigating the performance of coupled WRF-ROMS simulations of Hurricane Irene (2011) in a regional climate modeling framework, Atmospheric Research, 215, 57-74. https://doi.org/10.1016/j.atmosres.2018.08.017.
