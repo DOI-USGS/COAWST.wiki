@@ -161,6 +161,8 @@ Alves JMR, Caldeira R, Miranda (2020) Dynamics and oceanic response of the Madei
 
 Liu, X., Duan,Y., and Huo, Z. (2020). Development of a coupled atmosphere–ocean typhoon regional assimilation and prediction system for operational typhoon forecasting by the Chinese Academy of Meteorological Sciences—part I: experiments of Western North Pacific typhoons in 2016. Ocean Dynamics (2020) 70:1225–1238. https://doi.org/10.1007/s10236-020-01394-0
 
+Baisya, H., Pattnaik, S., Chakraborty, T. (2020) A coupled modeling approach to understand ocean coupling and energetics of tropical cyclones in the Bay of Bengal basin. Atmospheric Research, 246:105092. DOI: https://doi.org/10.1016/j.atmosres.2020.105092
+
 Chen, L., Gong, W., Zhang, H., Zhu, L., & Cheng, W. (2020). Lateral circulation and associated sediment transport in a convergent estuary. Journal of Geophysical Research: Oceans, 125, e2019JC015926. https://doi.org/10.1029/2019JC015926
 
 Alimohammadi, M., Malakooti, H. & Rahbani, M. Comparison of momentum roughness lengths of the WRF-SWAN online coupling and WRF model in simulation of tropical cyclone Gonu. Ocean Dynamics 70, 1531–1545 (2020). https://doi.org/10.1007/s10236-020-01417-w
@@ -205,9 +207,13 @@ Calvino, C., Dabrowski, T. & Dias, F. A study of the sea level and current effec
 
 Fischereit J, Larsén XG and Hahmann AN (2022) Climatic Impacts of Wind-Wave-Wake Interactions in Offshore Wind Farms. Front. Energy Res. 10:881459. doi: 10.3389/fenrg.2022.881459](https://doi.org/10.3389/fenrg.2022.881459.
 
+Chakraborty, T., Pattnaik, S., Baisya, H., Vishwakarma, V. (2022) Investigation of Ocean Sub-Surface Processes in Tropical Cyclone Phailin Using a Coupled Modeling Framework: Sensitivity to Ocean Conditions. Oceans, 3(3):364-388. DOI: https://doi.org/10.3390/oceans3030025
+
 Lin, S.; Sheng, J. (2023). Interactions between Surface Waves, Tides, and Storm-Induced Currents over Shelf Waters of the Northwest Atlantic. J. Mar. Sci. Eng. 2023, 11, 555. https://doi.org/10.3390/jmse11030555
 
 Chakraborty, T., Pattnaik, S. & Joseph, S. Influence of tropical cyclone Jawad on the surface and sub-surface circulation in the Bay of Bengal: ocean–atmosphere feedback. Ocean Dynamics 73, 619–637 (2023). https://doi.org/10.1007/s10236-023-01572-w
+
+Chakraborty, T., Pattnaik, S., Baisya, H. (2023) Investigating the precipitation features of monsoon deep depressions over the Bay of Bengal using high-resolution stand-alone and coupled simulations. Quarterly Journal of the Royal Meteorological Society, 149(753):1213-1235. DOI: https://doi.org/10.1002/qj.4449
 
 Yoshikai, M., Nakamura, T., Herrera, E. C., Suwa, R., Rollon, R., Ray, R., Furukawa, K., Nadaoka, K. (2023)., Representing the impact of Rhizophora mangroves on flow in a hydrodynamic model (COAWST_rh v1.0): the importance of three-dimensional root system structures. Geosci. Model Dev., V 16, IS 20, 5847-5863, https://gmd.copernicus.org/articles/16/5847/2023/gmd-16-5847-2023.pdf, 10.5194/gmd-16-5847-2023.
 
