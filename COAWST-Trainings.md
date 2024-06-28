@@ -1,7 +1,7 @@
 2021 Training
 In 2021 the training was virtual, and over 125 people were invited. 
 Presentations and video recordings are available here:
-https://drive.google.com/drive/u/0/folders/1OIV4r5lym-kRiBvuOMpojjySXgxWDsZy
+https://drive.google.com/drive/u/0/folders/1EsjR_NciSNDcd4ZGP0edEjfOi1z2HvKc
 
 ********************************************************************************
 2019 Training
