@@ -193,6 +193,8 @@ Palaeogeography, Palaeoclimatology, Palaeoecology, Volume 572, 2021, 110391, ISS
 
 Dongxiao Yin, Z. George Xue, Warner John, Daoyang Bao, Yongjie Huang; Wei Yu. (2021). Hydrometeorology and Hydrology of Flooding in Cape Fear River Basin During Hurricane Florence in 2018. Journal of Hydrology, https://doi.org/10.1016/j.jhydrol.2021.127139.
 
+Hughes, C. J., Liu, G., Perrie, W., & Sheng, J. (2021). Impact of Langmuir turbulence, wave breaking, and Stokes drift on upper ocean dynamics under hurricane conditions. Journal of Geophysical Research: Oceans, 126, e2021JC017388. https://doi.org/10.1029/2021JC017388
+
 Pezzi, L.P., Quadro, M.F.L., Lorenzzetti, J.A. et al. The effect of Oceanic South Atlantic Convergence Zone episodes on regional SST anomalies: the roles of heat fluxes and upper-ocean dynamics. Clim Dyn (2022). https://doi.org/10.1007/s00382-022-06195-3
 
 Xu, Y., Kalra, T. S., Ganju, N. K., & Fagherazzi, S. (2022). Modeling the dynamics of salt marsh development in coastal land reclamation. Geophysical Research Letters, 49, e2021GL095559. https://doi.org/10.1029/2021GL095559
