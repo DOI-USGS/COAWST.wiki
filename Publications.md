@@ -221,6 +221,9 @@ Yoshikai, M., Nakamura, T., Herrera, E. C., Suwa, R., Rollon, R., Ray, R., Furuk
 
 Leung, N.-C.; Chow, C.-K.; Lau, D.-S.; Lam, C.-C.; Chan, P.-W. WRF-ROMS-SWAN Coupled Model Simulation Study: Effect of Atmosphere–Ocean Coupling on Sea Level Predictions Under Tropical Cyclone and Northeast Monsoon Conditions in Hong Kong. Atmosphere 2024, 15, 1242. https://doi.org/10.3390/atmos15101242
 
+Cambazoglu, M.K., Armstrong, B.N., and Wiggert, J.D. (2024). Development of a daily coastal ocean model for Mississippi Sound and Bight
+Ocean Dynamics, 74:987–1004, https://doi.org/10.1007/s10236-024-01645-4
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
