@@ -211,6 +211,8 @@ Fischereit J, Larsén XG and Hahmann AN (2022) Climatic Impacts of Wind-Wave-Wak
 
 Chakraborty, T., Pattnaik, S., Baisya, H., Vishwakarma, V. (2022) Investigation of Ocean Sub-Surface Processes in Tropical Cyclone Phailin Using a Coupled Modeling Framework: Sensitivity to Ocean Conditions. Oceans, 3(3):364-388. DOI: https://doi.org/10.3390/oceans3030025
 
+Jianting Du, Xiaoli Guo Larsén, Sheng Chen, Rodolfo Bolaños, Merete Badger, Yang Yang, (2022). The impact of wind–wave coupling with WBLM on coastal storm simulations, Ocean Modelling, Volume 180, 102135, https://doi.org/10.1016/j.ocemod.2022.102135.
+
 Lin, S.; Sheng, J. (2023). Interactions between Surface Waves, Tides, and Storm-Induced Currents over Shelf Waters of the Northwest Atlantic. J. Mar. Sci. Eng. 2023, 11, 555. https://doi.org/10.3390/jmse11030555
 
 Chakraborty, T., Pattnaik, S. & Joseph, S. Influence of tropical cyclone Jawad on the surface and sub-surface circulation in the Bay of Bengal: ocean–atmosphere feedback. Ocean Dynamics 73, 619–637 (2023). https://doi.org/10.1007/s10236-023-01572-w
