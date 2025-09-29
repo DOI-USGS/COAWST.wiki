@@ -228,6 +228,8 @@ Ocean Dynamics, 74:987–1004, https://doi.org/10.1007/s10236-024-01645-4
 
 Allen, R. M., Ganju, N. K., Kalra, T. S.,  Aretxabaleta, A. L., & Lacy, J. R. (2024). Sensitivity analysis of a dynamic vegetation‐sediment transport model using equadratures: Exploring inorganic accretion on a marsh platform. Journal of Geophysical Research: Earth Surface, 129, e2024JF007945. https://doi.org/10.1029/2024JF007945
 
+Lin, S., & Gan, J. (2025). Variability and dynamics of wave effects on upwelling circulation off the Pearl River Estuary. Journal of Geophysical Research: Oceans, 130, e2025JC022928. https://doi.org/10.1029/2025JC022928.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
