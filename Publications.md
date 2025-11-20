@@ -230,6 +230,8 @@ Allen, R. M., Ganju, N. K., Kalra, T. S.,  Aretxabaleta, A. L., & Lacy, J. R. (2
 
 Lin, S., & Gan, J. (2025). Variability and dynamics of wave effects on upwelling circulation off the Pearl River Estuary. Journal of Geophysical Research: Oceans, 130, e2025JC022928. https://doi.org/10.1029/2025JC022928.
 
+Warner, J. C., Sherwood, C. R., Carson, M., Manzella, E., Olabarrieta, M., Subgranon, A., et al. (2025). Inundation processes, barrier island breaching, and structure impacts during Hurricane Michael (2018). Earth and Space Science, 12, e2025EA004446. https://doi.org/10.1029/2025EA004446.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
@@ -243,6 +245,8 @@ http://omgsrv1.meas.ncsu.edu:8080/CNAPS/atm.jsp
 Madeira Island Oceanic Observatory forecasting
 https://oom.arditi.pt/mission072018/
 
+COAWST 3.8 Docker Hub Container
+https://hub.docker.com/r/redoceanv1/coawst_inwave
 
 Acknowledgements
 We thank all the modeling and tool systems for open access to their codes, and to the Integration and Application Network (ian.umces.edu/symbols), University of Maryland Center for Environmental Science, for the courtesy use of their symbols and diagrams.
