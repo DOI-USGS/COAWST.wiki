@@ -34,6 +34,8 @@ Defne, Z. and Ganju, N.K., 2015. Quantifying the residence time and flushing cha
 
 M. Reza Hashemi, Simon P. Neill & Alan G. Davies (2015) A coupled tidewave model for the NW European shelf seas, Geophysical & Astrophysical Fluid Dynamics, 109:3, 234-253, DOI: 10.1080/03091929.2014.944909.
 
+Drews, C. Directional Storm Surge in Enclosed Seas: The Red Sea, the Adriatic, and Venice. J. Mar. Sci. Eng. 2015, 3, 356-367. https://doi.org/10.3390/jmse3020356.
+
 Danqin Ren, Jiantin Du, Feng Hua, Yongzeng Yang, Lei Han (2016). Analysis of different atmospheric physical parameterizations in COAWST modeling system for the Tropical Storm Nock-ten application. Natural Hazards. 1-18, 10.1007/s11069-016-2225-0.    http://www.tandfonline.com/doi/abs/10.1080/03091929.2014.944909
 
 Carniel, S., Benetazzo, A., Bonaldo, D., Falcieri, F.M., Miglietta, M.M., Ricchi, A., and Sclavo, M. (2016). Scratching beneath the surface while coupling atmosphere, ocean and waves: Analysis of a dense water formation event. Ocean Modeling, 101, 101-112.
