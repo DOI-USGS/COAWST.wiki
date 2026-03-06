@@ -234,6 +234,8 @@ Lin, S., & Gan, J. (2025). Variability and dynamics of wave effects on upwelling
 
 Warner, J. C., Sherwood, C. R., Carson, M., Manzella, E., Olabarrieta, M., Subgranon, A., et al. (2025). Inundation processes, barrier island breaching, and structure impacts during Hurricane Michael (2018). Earth and Space Science, 12, e2025EA004446. https://doi.org/10.1029/2025EA004446.
 
+Undzis, B., Moriarty, J. M., Eidam, E. F., & Overeem, I. (2025). The influence of wave events on open water suspended sediment fluxes on the Alaskan Beaufort Sea shelf: A numerical modeling study. Journal of Geophysical Research: Oceans, 130, e2025JC023043. https://doi.org/10.1029/2025JC023043
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
