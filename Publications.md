@@ -238,6 +238,8 @@ Warner, J. C., Sherwood, C. R., Carson, M., Manzella, E., Olabarrieta, M., Subgr
 
 Undzis, B., Moriarty, J. M., Eidam, E. F., & Overeem, I. (2025). The influence of wave events on open water suspended sediment fluxes on the Alaskan Beaufort Sea shelf: A numerical modeling study. Journal of Geophysical Research: Oceans, 130, e2025JC023043. https://doi.org/10.1029/2025JC023043
 
+Rogers, J. S., Zhang, W., Mollica, N. R., Fox, M. D., & Cohen, A. L. (2026). Interacting effects of sea-level rise and ocean warming reshape thermal environments on a coral reef. Geophysical Research Letters, 53, e2025GL120406. https://doi.org/10.1029/2025GL120406
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
