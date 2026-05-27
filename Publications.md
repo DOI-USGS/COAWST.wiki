@@ -240,6 +240,8 @@ Undzis, B., Moriarty, J. M., Eidam, E. F., & Overeem, I. (2025). The influence o
 
 Rogers, J. S., Zhang, W., Mollica, N. R., Fox, M. D., & Cohen, A. L. (2026). Interacting effects of sea-level rise and ocean warming reshape thermal environments on a coral reef. Geophysical Research Letters, 53, e2025GL120406. https://doi.org/10.1029/2025GL120406
 
+Cheng, X., Yang, L., Fei, J., Huang, X., & Li, X. (2026). Wave responses and feedbacks modulated air-sea energy transfer under concentric eyewalls of Typhoon Sinlaku (2008). Journal of Geophysical Research: Oceans, 131, e2025JC023290. https://doi.org/10.1029/2025JC023290
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
