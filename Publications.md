@@ -225,6 +225,8 @@ Yoshikai, M., Nakamura, T., Herrera, E. C., Suwa, R., Rollon, R., Ray, R., Furuk
 
 Torsri, K., Faikrua, A., Peangta, P., Sawangwattanaphaibun, R., Akaranee, J. and Sarinnapakorn, K. (2023). Simulating Heavy Rainfall Associated with Tropical Cyclones and Atmospheric Disturbances in Thailand Using the Coupled WRF-ROMS Model—Sensitivity Analysis of Microphysics and Cumulus Parameterization Schemes. Atmosphere, 2023, 14(10), 1574, https://doi.org/10.3390/atmos14101574.
 
+Xu, X., Voermans, J. J., Zhang, W., Zhao, B., Qiao, F., Liu, Q., et al. (2023). Tropical Cyclone modeling with the inclusion of wave-coupled processes: Sea spray and wave turbulence. Geophysical Research Letters, 50, e2023GL106536. https://doi.org/10.1029/2023GL106536.
+
 Leung, N.-C.; Chow, C.-K.; Lau, D.-S.; Lam, C.-C.; Chan, P.-W. WRF-ROMS-SWAN Coupled Model Simulation Study: Effect of Atmosphere–Ocean Coupling on Sea Level Predictions Under Tropical Cyclone and Northeast Monsoon Conditions in Hong Kong. Atmosphere 2024, 15, 1242. https://doi.org/10.3390/atmos15101242
 
 Cambazoglu, M.K., Armstrong, B.N., and Wiggert, J.D. (2024). Development of a daily coastal ocean model for Mississippi Sound and Bight
