@@ -175,6 +175,8 @@ Guoqiang,L., Kumar, N., Harcourt, R., and Perrie, W. (2020). Bulk, Spectral and 
 
 Azevedo, C. C., Camargo, C. M. L., Alves, J., & Caldeira, R. M. A. (2020). Convection and heat transfer in island (warm) wakes, Journal of Physical Oceanography, . Retrieved Feb 9, 2021, from https://journals.ametsoc.org/view/journals/phoc/aop/JPO-D-20-0103.1/JPO-D-20-0103.1.xml
 
+Abolfazli, E., Liang, J.-H., Fan, Y., Chen, Q. J., Walker, N. D., & Liu, J. (2020). Surface gravity waves and their role in ocean-atmosphere coupling in the Gulf of Mexico. Journal of Geophysical Research: Oceans, 125, e2018JC014820. https://doi.org/10.1029/2018JC014820.
+
 Dukhovskoy Dmitry S., Morey Steven L., Chassignet Eric P., Chen Xu, Coles Victoria J., Cui Linlin, Harris Courtney K., Hetland Robert, Hsu Tian-Jian, Manning Andrew J., Stukel Michael, Thyng Kristen, Wang Jiaze (2021). Development of the CSOMIO Coupled Ocean-Oil-Sediment-Biology Model. Frontiers in Marine Science, 8, https://www.frontiersin.org/article/10.3389/fmars.2021.629299.
  
 Chant, R.J., Ralston, D.K., Ganju, N.K., Pianca, C., Simonson, A.E. and Cartwright, R.A., 2021. Sediment budget estimates for a highly impacted embayment with extensive wetland loss. Estuaries and Coasts, 44(3), pp.608-626.
