@@ -34,6 +34,10 @@ Defne, Z. and Ganju, N.K., 2015. Quantifying the residence time and flushing cha
 
 M. Reza Hashemi, Simon P. Neill & Alan G. Davies (2015) A coupled tidewave model for the NW European shelf seas, Geophysical & Astrophysical Fluid Dynamics, 109:3, 234-253, DOI: 10.1080/03091929.2014.944909.
 
+Kumar, N., Feddersen, F., Uchiyama, Y., McWilliams, J., & O’Reilly, W. (2015). Midshelf to Surfzone Coupled ROMS-SWAN Model Data Comparison of Waves, Currents, and Temperature: Diagnosis of Subtidal Forcings and Response. Journal of Physical Oceanography. https://doi.org/10.1175/JPO-D-14-0151.1 
+
+Kumar, N., Feddersen, F., Suanda, S., Uchiyama, Y., & McWilliams, J. (2015). Mid- to inner-shelf coupled ROMS-SWAN model-data comparison of currents and temperature: Diurnal and semidiurnal variability. Journal of Physical Oceanography, 46(3), 841–862. https://doi.org/10.1175/JPO-D-15-0103.1
+
 Drews, C. Directional Storm Surge in Enclosed Seas: The Red Sea, the Adriatic, and Venice. J. Mar. Sci. Eng. 2015, 3, 356-367. https://doi.org/10.3390/jmse3020356.
 
 Danqin Ren, Jiantin Du, Feng Hua, Yongzeng Yang, Lei Han (2016). Analysis of different atmospheric physical parameterizations in COAWST modeling system for the Tropical Storm Nock-ten application. Natural Hazards. 1-18, 10.1007/s11069-016-2225-0.    http://www.tandfonline.com/doi/abs/10.1080/03091929.2014.944909
