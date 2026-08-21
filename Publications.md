@@ -274,5 +274,10 @@ Pathogen Forecast Southern CA / San Diego - Tijuana Border
 https://pfmweb.ucsd.edu/
 
 
-Acknowledgements
+Acknowledgements:
 We thank all the modeling and tool systems for open access to their codes, and to the Integration and Application Network (ian.umces.edu/symbols), University of Maryland Center for Environmental Science, for the courtesy use of their symbols and diagrams.
+
+COAWST Applications Catalog:
+https://geonarrative.usgs.gov/coawst_catalog/
+
+
