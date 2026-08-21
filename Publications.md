@@ -246,6 +246,8 @@ Warner, J. C., Sherwood, C. R., Carson, M., Manzella, E., Olabarrieta, M., Subgr
 
 Undzis, B., Moriarty, J. M., Eidam, E. F., & Overeem, I. (2025). The influence of wave events on open water suspended sediment fluxes on the Alaskan Beaufort Sea shelf: A numerical modeling study. Journal of Geophysical Research: Oceans, 130, e2025JC023043. https://doi.org/10.1029/2025JC023043.
 
+Chakraborty, S., Pattnaik, S., Banerjee, A. et al. (2025) Investigation of the contrasting influence of air–sea interactions on the intensification process of pre- and post-monsoon tropical cyclones over the Bay of Bengal in a coupled model framework. Quarterly Journal of the Royal Meteorological Society, e4957. DOI:  https://doi.org/10.1002/qj.4957
+
 Rogers, J. S., Zhang, W., Mollica, N. R., Fox, M. D., & Cohen, A. L. (2026). Interacting effects of sea-level rise and ocean warming reshape thermal environments on a coral reef. Geophysical Research Letters, 53, e2025GL120406. https://doi.org/10.1029/2025GL120406.
 
 Cheng, X., Yang, L., Fei, J., Huang, X., & Li, X. (2026). Wave responses and feedbacks modulated air-sea energy transfer under concentric eyewalls of Typhoon Sinlaku (2008). Journal of Geophysical Research: Oceans, 131, e2025JC023290. https://doi.org/10.1029/2025JC023290.
