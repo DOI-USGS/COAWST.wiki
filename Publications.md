@@ -254,6 +254,10 @@ Cheng, X., Yang, L., Fei, J., Huang, X., & Li, X. (2026). Wave responses and fee
 
 Falk Feddersen, M. S. Spydell, Akanksha Gupta, Sarah N. Giddings, Amaia Ruiz de Alegría Arzaburu, Ian Brunjes, Corey Olfe, Clarissa Anderson, Andrew D. Barton, James Behrens, Katherine Berman, Jeff Bowman, Bruce D. Cornuelle, Ganesh Gopalakrishnan, Shelby Marhoefer-Jess, Uwe Send, Matthias Lankhorst, Nathali Cordero Quiros; Pathogen Forecast Model Version 1.0: A Process-based Five-Day Beach Advisory Forecast System for the San Diego/Tijuana Region. Environ. Sci. Technol. 11 (August 2026); 60 (31): 21913–21926. https://doi.org/10.1021/acs.est.6c04225.
 
+Li, L., Li, Y., & Tang, Y. (2026). The modulation of tropical cyclone intensity by subsurface salinity stratification: An idealized study using coupled general circulation model. Journal of Geophysical Research: Oceans, 131, e2025JC023957. https://doi.org/10.1029/2025JC023957.
+
+Du, Z., Harris, C. K., Southwood, R., Yin, D., Bao, D., Ye, F., et al. (2026). Redistribution of sediment and particulate mercury within upstream reaches of Galveston Bay in response to hurricane Harvey. Journal of Geophysical Research: Oceans, 131, e2025JC023581. https://doi.org/10.1029/2025JC023581.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
