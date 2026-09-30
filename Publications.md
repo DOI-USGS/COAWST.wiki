@@ -258,6 +258,8 @@ Li, L., Li, Y., & Tang, Y. (2026). The modulation of tropical cyclone intensity 
 
 Du, Z., Harris, C. K., Southwood, R., Yin, D., Bao, D., Ye, F., et al. (2026). Redistribution of sediment and particulate mercury within upstream reaches of Galveston Bay in response to hurricane Harvey. Journal of Geophysical Research: Oceans, 131, e2025JC023581. https://doi.org/10.1029/2025JC023581.
 
+Bose, N. d. A., Farina, L., Dantas, V. d. A., Cruz Bezerra, L. A., Lima Oliveira, L. d., Souza do Espírito Santos, A. R., et al. (2026). The role of wave-induced stress and drag coefficients in offshore wind power production. Journal of Geophysical Research: Oceans, 131, e2025JC023741. https://doi.org/10.1029/2025JC023741.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
