@@ -260,6 +260,8 @@ Du, Z., Harris, C. K., Southwood, R., Yin, D., Bao, D., Ye, F., et al. (2026). R
 
 Bose, N. d. A., Farina, L., Dantas, V. d. A., Cruz Bezerra, L. A., Lima Oliveira, L. d., Souza do Espírito Santos, A. R., et al. (2026). The role of wave-induced stress and drag coefficients in offshore wind power production. Journal of Geophysical Research: Oceans, 131, e2025JC023741. https://doi.org/10.1029/2025JC023741.
 
+Liu, F., Zhang, H., & Wu, R. (2026). Impacts of precipitation on upper-ocean responses: A COAWST modeling study. Journal of Geophysical Research: Oceans, 131, e2025JC023257. https://doi.org/10.1029/2025JC023257.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
