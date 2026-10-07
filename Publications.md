@@ -262,6 +262,8 @@ Bose, N. d. A., Farina, L., Dantas, V. d. A., Cruz Bezerra, L. A., Lima Oliveira
 
 Liu, F., Zhang, H., & Wu, R. (2026). Impacts of precipitation on upper-ocean responses: A COAWST modeling study. Journal of Geophysical Research: Oceans, 131, e2025JC023257. https://doi.org/10.1029/2025JC023257.
 
+Bernstein, D. N., Armstrong, B. N., Razavi Arab, A., Cambazoglu, M. K., & Wiggert, J. D. (2026). The influence of sea‐land breeze on the circulation and air‐sea thermodynamics of the Mississippi Sound and Bight. Geophysical Research Letters, 53, e2026GL123988. https://doi.org/10.1029/2026GL123988.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
