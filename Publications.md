@@ -264,6 +264,8 @@ Liu, F., Zhang, H., & Wu, R. (2026). Impacts of precipitation on upper-ocean res
 
 Bernstein, D. N., Armstrong, B. N., Razavi Arab, A., Cambazoglu, M. K., & Wiggert, J. D. (2026). The influence of sea‐land breeze on the circulation and air‐sea thermodynamics of the Mississippi Sound and Bight. Geophysical Research Letters, 53, e2026GL123988. https://doi.org/10.1029/2026GL123988.
 
+Chen, L., Zhou, W., Wang, Q. et al. Performance evaluation of COAWST model in simulating typhoon “Soulik” on Kunpeng (ARM) and Intel (x86) architectures. J. Ocean. Limnol. (2026). https://doi.org/10.1007/s00343-026-5232-3.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
