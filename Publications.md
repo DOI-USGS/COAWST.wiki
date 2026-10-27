@@ -266,6 +266,8 @@ Bernstein, D. N., Armstrong, B. N., Razavi Arab, A., Cambazoglu, M. K., & Wigger
 
 Chen, L., Zhou, W., Wang, Q. et al. Performance evaluation of COAWST model in simulating typhoon “Soulik” on Kunpeng (ARM) and Intel (x86) architectures. J. Ocean. Limnol. (2026). https://doi.org/10.1007/s00343-026-5232-3.
 
+Huang, Y., Feng, Y., Xue, H., Zheng, Y., Guo, X., Yang, Q., et al. (2026). Impact of typhoons Hato and Pakhar (2017) on particulate organic carbon transport in the Pearl River Estuary, China: A numerical study. Journal of Geophysical Research: Biogeosciences, 131, e2026JG009927. https://doi.org/10.1029/2026JG009927.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
