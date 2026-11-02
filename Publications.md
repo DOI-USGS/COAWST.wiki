@@ -268,6 +268,8 @@ Chen, L., Zhou, W., Wang, Q. et al. Performance evaluation of COAWST model in si
 
 Huang, Y., Feng, Y., Xue, H., Zheng, Y., Guo, X., Yang, Q., et al. (2026). Impact of typhoons Hato and Pakhar (2017) on particulate organic carbon transport in the Pearl River Estuary, China: A numerical study. Journal of Geophysical Research: Biogeosciences, 131, e2026JG009927. https://doi.org/10.1029/2026JG009927.
 
+Xuri Zhang, Feng Pan, Chunhua Qiu, Shouwen Zhang, Xueming Zhu, Shaojing Guo, Hui Wang, (2027). Mechanisms of wave-induced upper ocean response to Super Typhoon Yagi (2024), Ocean Modelling, Volume 205, 2027, 102859, ISSN 1463-5003, https://doi.org/10.1016/j.ocemod.2026.102859.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
