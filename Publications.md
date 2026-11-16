@@ -248,6 +248,8 @@ Undzis, B., Moriarty, J. M., Eidam, E. F., & Overeem, I. (2025). The influence o
 
 Chakraborty, S., Pattnaik, S., Banerjee, A. et al. (2025) Investigation of the contrasting influence of air–sea interactions on the intensification process of pre- and post-monsoon tropical cyclones over the Bay of Bengal in a coupled model framework. Quarterly Journal of the Royal Meteorological Society, e4957. DOI:  https://doi.org/10.1002/qj.4957
 
+Chen, Y., & Li, M. (2025). Impact of Hurricane Ian (2022) on Karenia brevis bloom on the West Florida Shelf. Geophysical Research Letters, 52, e2024GL113500. https://doi.org/10.1029/2024GL113500.
+
 Rogers, J. S., Zhang, W., Mollica, N. R., Fox, M. D., & Cohen, A. L. (2026). Interacting effects of sea-level rise and ocean warming reshape thermal environments on a coral reef. Geophysical Research Letters, 53, e2025GL120406. https://doi.org/10.1029/2025GL120406.
 
 Cheng, X., Yang, L., Fei, J., Huang, X., & Li, X. (2026). Wave responses and feedbacks modulated air-sea energy transfer under concentric eyewalls of Typhoon Sinlaku (2008). Journal of Geophysical Research: Oceans, 131, e2025JC023290. https://doi.org/10.1029/2025JC023290.
