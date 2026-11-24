@@ -274,6 +274,8 @@ Hughes CJ, Sheng J and Perrie W (2026) Wave-current interactions in the northwes
 
 Xuri Zhang, Feng Pan, Chunhua Qiu, Shouwen Zhang, Xueming Zhu, Shaojing Guo, Hui Wang, (2027). Mechanisms of wave-induced upper ocean response to Super Typhoon Yagi (2024), Ocean Modelling, Volume 205, 2027, 102859, ISSN 1463-5003, https://doi.org/10.1016/j.ocemod.2026.102859.
 
+He, Chen, Wu, Sheng, Zou, Jing, Wang, Hanyue, Liu, Yating, Liu, Xiaolei, and Wang, Yanhui (2026).  An Autonomous, Observation-Based Short-Term Wind 
+Forecasting Model Designed for Mobile Oceanography. Journal of Marine Science and Engineering. 14, 2204. jmse-14-02204-v2.pdf.
 
 Forecast systems:
 Hydro and Agro Informatics Institute
