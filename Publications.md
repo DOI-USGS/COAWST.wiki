@@ -277,6 +277,10 @@ Xuri Zhang, Feng Pan, Chunhua Qiu, Shouwen Zhang, Xueming Zhu, Shaojing Guo, Hui
 He, Chen, Wu, Sheng, Zou, Jing, Wang, Hanyue, Liu, Yating, Liu, Xiaolei, and Wang, Yanhui (2026).  An Autonomous, Observation-Based Short-Term Wind 
 Forecasting Model Designed for Mobile Oceanography. Journal of Marine Science and Engineering. 14, 2204. jmse-14-02204-v2.pdf.
 
+Yonghao Liang, Peng Liang, Lina Yang, Tianyu Zhang, Shuqin Zhang, Jing Liang (2027). An ensemble correction for sea surface current forecasts with Multi-mode neural network and its application in trajectory prediction of floating targets, Ocean Engineering, Volume 372, 2027, 129608, https://doi.org/10.1016/j.oceaneng.2026.129608.
+
+Kim Y-H, Cho W, Kang T, Park J, Park C, Kim T, Cha D-H, Jun S-Y and Min S-K (2026) Assessing anthropogenic thermodynamic influences on marine heatwaves near the Korean Peninsula using a coupled regional climate model. Front. Mar. Sci. 13:1932600. doi: 10.3389/fmars.2026.1932600
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
