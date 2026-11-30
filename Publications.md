@@ -281,6 +281,8 @@ Yonghao Liang, Peng Liang, Lina Yang, Tianyu Zhang, Shuqin Zhang, Jing Liang (20
 
 Kim Y-H, Cho W, Kang T, Park J, Park C, Kim T, Cha D-H, Jun S-Y and Min S-K (2026) Assessing anthropogenic thermodynamic influences on marine heatwaves near the Korean Peninsula using a coupled regional climate model. Front. Mar. Sci. 13:1932600. doi: 10.3389/fmars.2026.1932600
 
+Y. Chen, G. Li, M. Zhou and H. Zhang, "Environment-Conditioned Sea Clutter Simulation for X-Band Maritime Radar Sensing," 2026 5th International Symposium on Sensor Technology and Control (ISSTC), Qingdao, China, 2026, pp. 1-6, doi: 10.1109/ISSTC72143.2026.11789837.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
