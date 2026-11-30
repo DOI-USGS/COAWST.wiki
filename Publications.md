@@ -283,6 +283,8 @@ Kim Y-H, Cho W, Kang T, Park J, Park C, Kim T, Cha D-H, Jun S-Y and Min S-K (202
 
 Y. Chen, G. Li, M. Zhou and H. Zhang, "Environment-Conditioned Sea Clutter Simulation for X-Band Maritime Radar Sensing," 2026 5th International Symposium on Sensor Technology and Control (ISSTC), Qingdao, China, 2026, pp. 1-6, doi: 10.1109/ISSTC72143.2026.11789837.
 
+Young-Hyun, Kim, et al. "Assessing Anthropogenic Thermodynamic Influences on Marine Heatwaves Near the Korean Peninsula using a Coupled Regional Climate Model." Frontiers in Marine Science (2026): 20. ProQuest. Web. 30 Nov. 2026.
+
 Forecast systems:
 Hydro and Agro Informatics Institute
 http://www.thaiwater.net/v3/wrfroms/rain_forecast_pre/tab1/image1
